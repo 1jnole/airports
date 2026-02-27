@@ -1,0 +1,18 @@
+$header-height: 64px;
+$footer-height: 64px;
+
+$sidebar-width: 200px;
+$content-width: 700px;
+$layout-gap: 24px;
+
+$menu-item-height: 56px;
+
+$icon-size: 24px;
+
+$separator-height: 16px;
+$separator-width: 1px;
+
+$frame-width: 1440px;
+$container-max: $frame-width;
+$wrapper-width: $sidebar-width + $layout-gap + $content-width;
+$hero-height: 200px;

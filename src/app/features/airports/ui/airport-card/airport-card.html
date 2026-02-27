@@ -1,0 +1,12 @@
+<button
+  type="button"
+  class="airport-card"
+  [attr.aria-label]="'View details for ' + airport().name + ' airport'"
+  (click)="onCardClick()"
+>
+  <h3 class="airport-card__title">{{ airport().name }}</h3>
+  <p class="airport-card__iata">{{ airport().key }}</p>
+
+  <p class="airport-card__line">City: {{ airport().city }}</p>
+  <p class="airport-card__line">Country: {{ airport().country }}</p>
+</button>

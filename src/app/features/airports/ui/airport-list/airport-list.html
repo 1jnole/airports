@@ -1,0 +1,9 @@
+<section class="airport-list">
+  <div class="airport-list__grid">
+    @for (airport of airports(); track airport.key) {
+      <app-airport-card [airport]="airport" (cardClick)="emitAirportSelect($event)" />
+    } @empty {
+      <p class="airport-list__empty">No airports found.</p>
+    }
+  </div>
+</section>

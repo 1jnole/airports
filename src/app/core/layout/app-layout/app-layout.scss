@@ -1,0 +1,32 @@
+@use 'styles/tokens/index' as *;
+
+.app-shell {
+  min-block-size: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: $color-white;
+  color: $gray-75;
+}
+
+.app-shell__body {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: $layout-gap;
+  max-inline-size: $wrapper-width;
+  margin-inline: auto;
+  padding: $space-8 0;
+  inline-size: 100%;
+}
+
+@media (max-width: $wrapper-width) {
+  .app-shell__body {
+    padding-inline: $space-4;
+  }
+}
+
+.app-shell__main {
+  flex: 0 0 $content-width;
+  max-inline-size: $content-width;
+  inline-size: 100%;
+}

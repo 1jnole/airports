@@ -1,0 +1,50 @@
+@use 'styles/tokens/index' as *;
+
+.airport-card {
+  appearance: none;
+  display: flex;
+  flex-direction: column;
+  gap: $space-2;
+  width: 100%;
+  padding: $space-4;
+  border: $border-1;
+  border-radius: $radius-1;
+  background: $color-white;
+  box-shadow: $shadow-1;
+  box-sizing: border-box;
+  cursor: pointer;
+  text-align: left;
+  color: $gray-75;
+}
+
+.airport-card:focus-visible {
+  outline: 2px solid $color-primary-a;
+  outline-offset: 2px;
+}
+
+.airport-card__title {
+  margin: 0;
+  font-family: $font-family-base;
+  font-size: $font-size-menu;
+  line-height: $line-height-menu;
+  font-weight: $font-weight-bold;
+  color: $gray-60;
+}
+
+.airport-card__iata {
+  margin: 0;
+  font-family: $font-family-base;
+  font-size: $font-size-user;
+  line-height: $line-height-user;
+  font-weight: $font-weight-bold;
+  color: $gray-30;
+}
+
+.airport-card__line {
+  margin: 0;
+  font-family: $font-family-base;
+  font-size: $font-size-user;
+  line-height: $line-height-user;
+  font-weight: $font-weight-bold;
+  color: $gray-60;
+}

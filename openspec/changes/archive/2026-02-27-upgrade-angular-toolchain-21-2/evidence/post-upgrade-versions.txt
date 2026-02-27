@@ -1,0 +1,37 @@
+airports@0.0.0 C:\Users\Jorge\WebstormProjects\airports
+├─┬ @angular-devkit/build-angular@21.2.0
+│ ├── @angular/build@21.2.0 deduped
+│ ├── @angular/compiler-cli@21.2.0 deduped
+│ ├── @angular/core@21.2.0 deduped
+│ └─┬ @ngtools/webpack@21.2.0
+│   └── @angular/compiler-cli@21.2.0 deduped
+├─┬ @angular-eslint/builder@21.2.0
+│ └── @angular/cli@21.2.0 deduped
+├─┬ @angular/animations@21.2.0
+│ └── @angular/core@21.2.0 deduped
+├─┬ @angular/build@21.2.0
+│ ├── @angular/compiler-cli@21.2.0 deduped
+│ └── @angular/core@21.2.0 deduped
+├─┬ @angular/cdk@21.2.0
+│ └── @angular/core@21.2.0 deduped
+├── @angular/cli@21.2.0
+├─┬ @angular/common@21.2.0
+│ └── @angular/core@21.2.0 deduped
+├── @angular/compiler-cli@21.2.0
+├── @angular/core@21.2.0
+├─┬ @angular/elements@21.2.0
+│ └── @angular/core@21.2.0 deduped
+├─┬ @angular/forms@21.2.0
+│ └── @angular/core@21.2.0 deduped
+├─┬ @angular/material@21.2.0
+│ ├── @angular/cdk@21.2.0 deduped
+│ └── @angular/core@21.2.0 deduped
+├─┬ @angular/platform-browser-dynamic@21.2.0
+│ └── @angular/core@21.2.0 deduped
+├─┬ @angular/platform-browser@21.2.0
+│ └── @angular/core@21.2.0 deduped
+├─┬ @angular/router@21.2.0
+│ └── @angular/core@21.2.0 deduped
+└─┬ @ngrx/signals@21.0.1
+  └── @angular/core@21.2.0 deduped
+

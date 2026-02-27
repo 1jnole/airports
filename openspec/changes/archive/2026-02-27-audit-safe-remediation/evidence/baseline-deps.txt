@@ -1,0 +1,7 @@
+airports@0.0.0 C:\Users\Jorge\WebstormProjects\airports
+├── @angular-devkit/build-angular@21.1.0
+├─┬ @angular-eslint/builder@21.1.0
+│ └── @angular/cli@21.1.0 deduped
+├── @angular/cli@21.1.0
+└── stubby@5.1.0
+

@@ -1,0 +1,47 @@
+<main class="airport-detail-page" [attr.aria-busy]="loadingDetail()">
+  @if (loadingDetail()) {
+    <div class="airport-detail-page__loading">
+      <mat-spinner diameter="56"></mat-spinner>
+    </div>
+  } @else if (selectedAirport(); as airportData) {
+    <app-card class="airport-detail-page__card" role="region" aria-labelledby="airport-detail-title">
+      <div card-header>
+        <div>
+          <p class="airport-detail-page__eyebrow">Airport detail</p>
+          <h1 id="airport-detail-title" class="airport-detail-page__title">{{ airportData.name }}</h1>
+        </div>
+        <span class="airport-detail-page__code">{{ airportData.key }}</span>
+      </div>
+
+      <div card-body>
+        <dl class="airport-detail-page__meta">
+          <div class="airport-detail-page__row">
+            <dt>City</dt>
+            <dd>{{ airportData.city }}</dd>
+          </div>
+          <div class="airport-detail-page__row">
+            <dt>Country</dt>
+            <dd>{{ airportData.country }}</dd>
+          </div>
+          <div class="airport-detail-page__row">
+            <dt>Owner</dt>
+            <dd>{{ airportData.owner }}</dd>
+          </div>
+          <div class="airport-detail-page__row">
+            <dt>Build year</dt>
+            <dd>{{ airportData.build }}</dd>
+          </div>
+        </dl>
+      </div>
+    </app-card>
+  } @else if (error(); as errorMsg) {
+    <div class="airport-detail-page__error" role="alert">
+      <p> No airport found </p>
+    </div>
+  } @else {
+    <div class="airport-detail-page__empty">
+      <p>No airport found.</p>
+      <a class="btn-link" routerLink="/airports">Back to airports</a>
+    </div>
+  }
+</main>

@@ -1,0 +1,39 @@
+<header class="app-header" role="banner">
+  <div class="app-header__inner">
+    <div class="app-header__left">
+      @if (showBackButton()) {
+        <button class="app-header__icon-btn" type="button" (click)="goBack()" aria-label="Back">
+          <img
+            class="app-header__icon"
+            ngSrc="assets/header/arrow-left.svg"
+            width="24"
+            height="24"
+            alt=""
+            aria-hidden="true"
+          />
+        </button>
+      }
+
+    </div>
+
+    <div class="app-header__right" aria-label="User">
+      <div class="app-header__user">
+        <img class="app-header__icon" ngSrc="assets/header/user.svg" width="24" height="24" alt="" aria-hidden="true" />
+        <span class="app-header__user-name">{{ userName() }}</span>
+      </div>
+
+      <span class="app-header__separator" aria-hidden="true"></span>
+
+      <button class="app-header__logout" type="button" aria-label="Logout" (click)="logout()">
+        <img
+          class="app-header__icon"
+          ngSrc="assets/header/logout.svg"
+          width="24"
+          height="24"
+          alt=""
+          aria-hidden="true"
+        />
+      </button>
+    </div>
+  </div>
+</header>

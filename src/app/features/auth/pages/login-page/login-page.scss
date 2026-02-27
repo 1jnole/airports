@@ -1,0 +1,20 @@
+@use 'styles/tokens/index' as *;
+
+.login-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: $space-8;
+  background: $color-white;
+  color: $gray-75;
+
+  &__title {
+    margin-bottom: $space-8;
+    font-size: $font-size-h1;
+    line-height: $line-height-h1;
+    font-weight: $font-weight-bold;
+    color: $color-black;
+  }
+}

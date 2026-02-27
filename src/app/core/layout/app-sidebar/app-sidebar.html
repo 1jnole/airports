@@ -1,0 +1,40 @@
+<nav class="app-sidebar" aria-label="Primary">
+  <ul class="app-sidebar__list">
+    @for (item of items; track item.id) {
+      <li class="app-sidebar__item">
+        @if (item.link) {
+          <a
+            class="app-sidebar__link"
+            [routerLink]="item.link"
+            routerLinkActive="app-sidebar__link--active"
+            [routerLinkActiveOptions]="{ exact: false }"
+            ariaCurrentWhenActive="page"
+          >
+            <span class="app-sidebar__label">{{ item.label }}</span>
+
+            <img
+              class="app-sidebar__chevron"
+              ngSrc="assets/icons/chevron-right.svg"
+              width="16"
+              height="16"
+              alt=""
+              aria-hidden="true"
+            />
+          </a>
+        } @else {
+          <span class="app-sidebar__link app-sidebar__link--disabled" aria-disabled="true">
+            <span class="app-sidebar__label">{{ item.label }}</span>
+            <img
+              class="app-sidebar__chevron"
+              ngSrc="assets/icons/chevron-right.svg"
+              width="16"
+              height="16"
+              alt=""
+              aria-hidden="true"
+            />
+          </span>
+        }
+      </li>
+    }
+  </ul>
+</nav>

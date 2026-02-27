@@ -1,0 +1,123 @@
+@use 'styles/tokens/index' as *;
+
+.airport-detail-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: $space-6 $space-4;
+  gap: $space-4;
+  font-family: $font-family-base;
+}
+
+.airport-detail-page__card {
+  width: 100%;
+  max-width: 640px;
+}
+
+.airport-detail-page__loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: $space-10 * 6;
+  width: 100%;
+}
+
+.airport-detail-page__eyebrow {
+  margin: 0 0 $space-2 0;
+  font-size: $font-size-body;
+  line-height: $line-height-body;
+  color: $gray-60;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.airport-detail-page__title {
+  margin: 0;
+  font-size: $font-size-h1;
+  line-height: $line-height-h1;
+  font-weight: $font-weight-bold;
+  color: $gray-75;
+}
+
+.airport-detail-page__code {
+  padding: $space-2 $space-3;
+  background: $gray-15;
+  border-radius: $radius-1;
+  font-weight: $font-weight-semibold;
+  color: $gray-60;
+  white-space: nowrap;
+}
+
+.airport-detail-page__meta {
+  display: grid;
+  gap: $space-3;
+  margin: 0;
+}
+
+.airport-detail-page__row {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: $space-2;
+  align-items: baseline;
+
+  dt {
+    margin: 0;
+    font-weight: $font-weight-semibold;
+    color: $gray-60;
+  }
+
+  dd {
+    margin: 0;
+    color: $gray-75;
+    font-weight: $font-weight-regular;
+  }
+}
+
+.btn-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: $space-2 $space-4;
+  border: $border-1;
+  border-radius: $radius-1;
+  background: transparent;
+  color: $gray-75;
+  text-decoration: none;
+  font-weight: $font-weight-semibold;
+  transition:
+    background 150ms ease,
+    color 150ms ease,
+    box-shadow 150ms ease;
+
+  &:hover {
+    background: $gray-15;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-blue-light;
+    outline-offset: 2px;
+  }
+}
+
+.airport-detail-page__error,
+.airport-detail-page__empty {
+  width: 100%;
+  max-width: 640px;
+  padding: $space-4;
+  border: $border-1;
+  border-radius: $radius-1;
+  background: $gray-15;
+  color: $gray-75;
+  box-sizing: border-box;
+
+  p {
+    margin: 0 0 $space-3 0;
+  }
+}
+
+.airport-detail-page__error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-2;
+  margin-top: $space-2;
+}

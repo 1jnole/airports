@@ -1,0 +1,39 @@
+@use 'styles/tokens/index' as *;
+
+.app-card {
+  width: 100%;
+  background: $color-white;
+  border: $border-1;
+  border-radius: $radius-2;
+  box-shadow: $shadow-1;
+  padding: $space-6;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: $space-4;
+}
+
+.app-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: $space-4;
+}
+
+.app-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: $space-3;
+}
+
+.app-card__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: $space-3;
+}
+
+.app-card__header:empty,
+.app-card__body:empty,
+.app-card__actions:empty {
+  display: none;
+}
